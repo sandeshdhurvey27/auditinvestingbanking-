@@ -1,0 +1,11 @@
+[
+    {
+        "vendor_id": "V-101",
+        "vendor_name": "Apex Private Equity Partners",
+        "contract_terms": {
+            "committed_capital": 100000000.00,
+            "management_fee_rate": 0.02,
+            "fee_frequency": "Quarterly"
+        }
+    }
+]

@@ -1,0 +1,18 @@
+{
+    "invoice_id": "INV-998877",
+    "vendor_id": "V-101",
+    "vendor_name": "Apex Private Equity Partners",
+    "invoice_date": "2025-04-01",
+    "billing_period": "Q2 2025",
+    "line_items": [
+        {
+            "description": "Quarterly Management Fee",
+            "amount": 510000.00
+        },
+        {
+            "description": "Fund Admin Expenses",
+            "amount": 2500.00
+        }
+    ],
+    "total_amount": 512500.00
+}
